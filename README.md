@@ -1,2 +1,2 @@
 # 04-qosh-tepa-canal
-Repository for the analysis on and related to the Qosh Tepa Canal
+Repository for the Final Portfolio project - The Sustainability and Impact of Qosh Tepa Irrigation Project
